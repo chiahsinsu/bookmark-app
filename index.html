@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>書籤管理</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>書籤管理</h1>
+
+    <section class="form-section">
+      <form id="bookmark-form">
+        <div class="form-group">
+          <label for="name">書籤名稱</label>
+          <input type="text" id="name" placeholder="例如：Google" />
+          <span class="error" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="url">書籤網址</label>
+          <input type="text" id="url" placeholder="例如：https://google.com" />
+          <span class="error" id="url-error"></span>
+        </div>
+        <button type="submit">新增</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2 class="list-title">已新增書籤</h2>
+      <div class="list-card">
+        <div id="bookmark-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
