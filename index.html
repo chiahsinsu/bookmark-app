@@ -22,12 +22,25 @@
           <input type="text" id="url" placeholder="例如：https://google.com" />
           <span class="error" id="url-error"></span>
         </div>
+        <div class="form-group">
+          <label for="category">分類</label>
+          <select id="category">
+            <option value="未分類">未分類</option>
+            <option value="搜尋功能">搜尋功能</option>
+            <option value="購物網站">購物網站</option>
+            <option value="AI 工具">AI 工具</option>
+            <option value="社群媒體">社群媒體</option>
+            <option value="影音串流">影音串流</option>
+          </select>
+        </div>
         <button type="submit">新增</button>
       </form>
     </section>
 
     <section class="list-section">
       <h2 class="list-title">已新增書籤</h2>
+      <div class="filter-tabs" id="filter-tabs"></div>
+      <input type="text" id="search" placeholder="搜尋書籤名稱" class="search-input" />
       <div class="list-card">
         <div id="bookmark-list"></div>
       </div>
