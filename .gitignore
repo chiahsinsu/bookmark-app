@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Dependencies
+node_modules/
